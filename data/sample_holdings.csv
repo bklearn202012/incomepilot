@@ -1,0 +1,4 @@
+symbol,shares,avg_cost,account_type,tags
+TSLA,200,180,taxable,growth|core
+META,100,420,taxable,ai|core
+QQQ,300,390,retirement,index
